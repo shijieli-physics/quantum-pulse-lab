@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-pulse-lab"
+version = "0.1.0a0"
+authors = [{name = "Shijie Li"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["quantum-control", "optics", "simulation", "benchmark"]
+description = "Virtual optical pulse calibration and two-level simulation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2,<3"]
+
+[project.urls]
+Repository = "https://github.com/shijieli-physics/quantum-pulse-lab"
+Issues = "https://github.com/shijieli-physics/quantum-pulse-lab/issues"
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.9,<4"]
+mcp = ["mcp>=1.15,<2"]
+
+[project.scripts]
+qpl-mcp = "quantum_pulse_lab.mcp_server:main"
+qpl-benchmark = "quantum_pulse_lab.virtual_lab:main"
+qpl-bench = "quantum_pulse_lab.bench:main"
+qpl-bench-mcp = "quantum_pulse_lab.bench_mcp:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

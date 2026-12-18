@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Quantum Pulse Lab in your research, please cite this software and identify the version and benchmark configuration."
+title: "Quantum Pulse Lab"
+type: software
+authors:
+  - family-names: Li
+    given-names: Shijie
+version: "0.1.0-alpha"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/shijieli-physics/quantum-pulse-lab"
+abstract: >-
+  A Python toolkit for simulating optical pulse control, virtual photodiode
+  feedback, and the evaluation of control policies and experimental agents.
+keywords:
+  - quantum control
+  - optical pulses
+  - iterative learning control
+  - scientific agents
+  - benchmarking
